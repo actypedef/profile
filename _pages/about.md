@@ -41,7 +41,7 @@ I am an incoming **Ph.D. student** in Computer Science at **[Zhejiang University
     <div class="education-item__details">
       <div class="education-item__heading"><strong>Undergraduate Student · Elite Class</strong><span>2023–2027</span></div>
       <div><a href="https://en.tju.edu.cn/">Tianjin University</a>, School of Computer Science and Technology</div>
-      <div class="education-item__advisor">Advisor: Prof. Peng Zhang</div>
+      <div class="education-item__advisor">Advisor: Prof. <a href="https://cic.tju.edu.cn/faculty/zhangpeng/index.html">Peng Zhang</a></div>
     </div>
   </div>
 </div>
